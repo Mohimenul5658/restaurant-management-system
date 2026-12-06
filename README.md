@@ -67,3 +67,21 @@ For protected API requests, send `Authorization: Token <token>`. Checkout takes 
 - This is a development configuration. Change `SECRET_KEY`, set `DEBUG=False`, configure allowed hosts and CORS, and serve the app securely before deployment.
 - Real card/mobile payment processing and image uploads are not included; payment status can be managed as a simulation, and menu images use image URLs.
 - Add project screenshots and a short demo video to the submission, then create a GitHub repository and commit the project with meaningful messages.
+
+
+
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/b4b3632f-dc5b-486f-abbf-96a5afd8b7db" />
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/8b8e4221-42f8-40fa-8702-f6975ad2d6ec" />
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/f568fc1e-68be-463a-9048-c87650db83f0" />
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/230d9128-d0b8-466c-8b16-e35c7b9705ce" />
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/f93bcd66-4d19-41b9-a5d4-f04c2a748f97" />
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/6d54ab07-0b0e-46a3-912d-0d2a8dae0faa" />
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/50d4da5d-d1f1-45d3-936f-30c33eb64059" />
+
